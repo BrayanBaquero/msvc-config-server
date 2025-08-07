@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: config-server
+  cloud:
+    config:
+      server:
+        git:
+          uri: file:///C:\Users\brian\Documents\UDEMY\config
+          default-label: master
+server:
+  port: 8888
+
+
