@@ -5,8 +5,9 @@ spring:
     config:
       server:
         git:
-          uri: file:///C:\Users\brian\Documents\UDEMY\config
-          default-label: master
+          uri: https://github.com/BrayanBaquero/msvc-configs.git
+       #   uri: file:///C:\Users\brian\Documents\UDEMY\config
+          default-label: main
 server:
   port: 8888
 
